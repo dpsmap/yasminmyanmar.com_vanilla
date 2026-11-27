@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Yasmin Enterprise Co., LTD. — Design System Tokens & Base Reset
+   Derived via Tier 1 Static Codebase Extraction from Source/yasminmyanmar.com
+   ========================================================================== */
+
+:root {
+  /* --- Brand & Accent Palette --- */
+  --color-brand-cyan-bar: #6ae0fc;
+  --color-brand-cyan-top: #27d6f1;
+  --color-brand-cyan-mid: #2cb2ef;
+  --color-brand-cyan-bot: #30a4ef;
+  --color-brand-teal: #338ab6;
+  --color-brand-navy: #0e3a5c;
+  --color-brand-ink: #112b3c;
+
+  /* --- Canvas & Neutral Surfaces --- */
+  --color-bg-canvas: #bbbbca;
+  --color-bg-marquee: #bebdcd;
+  --color-surface-white: #ffffff;
+  --color-surface-intro: #fffbff;
+  --color-surface-subtle: #f8f8f8;
+  --color-surface-contact: #c6c3d6;
+  --color-surface-contact-head: #e7dfe7;
+  --color-surface-office-head: #cccccc;
+  --color-surface-nav-rest: #c2cdd3;
+  --color-surface-nav-top: #d4dde2;
+  --color-surface-nav-bot: #b1bec6;
+
+  /* --- Borders & Dividers --- */
+  --color-border-office: #666666;
+  --color-border-subtle: #b4b4c4;
+  --color-border-input: #767676;
+
+  /* --- Typography Colors --- */
+  --color-text-primary: #14171f;
+  --color-text-secondary: #2b3040;
+  --color-text-muted: #4a5060;
+  --color-link: #0b4f8a;
+  --color-link-hover: #07345c;
+
+  /* --- Semantic Validation Colors --- */
+  --color-error: #b3261e;
+  --color-error-bg: #fce8e6;
+  --color-success: #146c2e;
+  --color-success-bg: #e6f4ea;
+  --color-focus-ring: #0b57d0;
+
+  /* --- Typography Families & Scale --- */
+  --font-family-base: Verdana, Arial, Helvetica, sans-serif;
+  --font-family-heading: Arial, Helvetica, sans-serif;
+  --font-family-marquee: Tahoma, Verdana, Arial, sans-serif;
+
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-sm: 0.8125rem;    /* 13px */
+  --font-size-base: 0.875rem;   /* 14px */
+  --font-size-md: 1rem;         /* 16px */
+  --font-size-lg: 1.125rem;     /* 18px */
+  --font-size-xl: 1.375rem;     /* 22px */
+  --font-size-hero: clamp(1.15rem, 2.6vw, 1.75rem);
+
+  --line-height-tight: 1.25;
+  --line-height-base: 1.55;
+
+  /* --- Layout & Spacing --- */
+  --container-max-width: 811px;
+  --wave-max-width: 1014px;
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+
+  /* --- Radii & Shadows --- */
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --shadow-card: 0 2px 6px rgba(17, 43, 60, 0.12);
+  --shadow-hover: 0 6px 14px rgba(17, 43, 60, 0.18);
+
+  /* --- Transitions --- */
+  --transition-fast: 180ms ease;
+  --transition-med: 260ms ease;
+}
+
+/* Base Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-bg-canvas);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  min-block-size: 100dvh;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+a {
+  color: var(--color-link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: var(--color-link-hover);
+}
+
+:where(a:any-link, button, input, textarea, summary):focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Visually Hidden Utility (WCAG / Modern Web Guidance) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
